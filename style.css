@@ -31,12 +31,14 @@ p {
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
+
 .carousel-slide {
   display: flex;
   transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .game-card {
+  flex: 0 0 100%;
   min-width: 100%;
   box-sizing: border-box;
   padding: 20px;
@@ -96,4 +98,14 @@ p {
   margin: 0 auto;
   padding: 0 20px;
   color: #ffffff;
+}
+
+@media screen and (max-width: 768px) and (orientation: portrait){
+  .corousel-container{
+    margin-top: 100px;
+  }
+  .game-card img {
+    max-width: 85%;
+    height: auto;
+  }
 }
