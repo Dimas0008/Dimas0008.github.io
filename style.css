@@ -100,15 +100,90 @@ p {
   color: #ffffff;
 }
 
-@media screen and (max-width: 768px) and (orientation: portrait){
-  .game-card img {
-    width: auto;
+/* ==================================================== */
+/* PENGATURAN KHUSUS MOBILE ANDROID (PORTRAIT & LANDSCAPE) */
+/* ==================================================== */
+
+@media screen and (max-width: 900px) {
+  /* Kunci container agar tombol dan gambar menyatu */
+  .carousel-container {
+    position: relative;
+    width: 90%;
+    max-width: 360px;
+    overflow: hidden; /* Mencegah gambar lain berjejer keluar */
+  }
+
+  /* Kunci 1 kartu game tepat 100% lebar container */
+  .game-card {
+    flex: 0 0 100%;
+    width: 100%;
     max-width: 100%;
-    height: auto;
-    max-height: 380px;
+    box-sizing: border-box;
+    padding: 0 10px;
+  }
+
+  /* Gambar cover selalu rata tengah */
+  .game-card img {
     display: block;
-    margin: 0 auto;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+    margin: 0 auto 12px auto;
+    width: auto;
+    max-width: 85%;
+    height: auto;
+  }
+
+  /* Posisikan tombol panah melekat di dalam carousel */
+  .nav-btn {
+    position: absolute;
+    top: 35%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border: none;
+    font-size: 20px;
+    padding: 10px 12px;
+    z-index: 10;
+    border-radius: 50%;
+  }
+
+  .prev-btn { left: 5px; }
+  .next-btn { right: 5px; }
+}
+
+/* 1. KHUSUS ANDROID MODE PORTRAIT (TEGAK) */
+@media screen and (max-width: 768px) and (orientation: portrait) {
+  .carousel-container {
+    margin: 120px auto 20px auto; /* Mendorong cover turun ke badan stik */
+  }
+
+  .game-card img {
+    max-height: 280px; /* Ukuran pas cover saat HP berdiri */
+  }
+}
+
+/* 2. KHUSUS ANDROID MODE LANDSCAPE (MIRING) */
+@media screen and (max-width: 900px) and (orientation: landscape) {
+  .carousel-container {
+    max-width: 340px;
+    margin: 40px auto 10px auto; /* Penyesuaian jarak atas saat miring */
+  }
+
+  .game-card img {
+    max-height: 160px; /* Mengecilkan cover agar tidak menutupi seluruh stik */
+  }
+
+  .nav-btn {
+    top: 30%;
+    padding: 8px 10px;
+  }
+
+  h1 {
+    font-size: 1.2rem;
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+
+  .game-card p {
+    font-size: 0.8rem;
+    line-height: 1.3;
   }
 }
