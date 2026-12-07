@@ -133,8 +133,8 @@ p {
 
   /* Posisikan tombol panah melekat di dalam carousel */
   .nav-btn {
-    position: absolute;
-    top: 35%;
+    position: fixed;
+    top: 50%;
     transform: translateY(-50%);
     background-color: rgba(0, 0, 0, 0.6);
     color: #ffffff;
@@ -172,7 +172,7 @@ p {
   }
 
   .nav-btn {
-    top: 30%;
+    top: 50%;
     padding: 8px 10px;
   }
 
