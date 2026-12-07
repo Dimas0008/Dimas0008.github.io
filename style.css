@@ -1,0 +1,94 @@
+body {
+  /* Mengambil gambar background dari folder lokal */
+  background-image: url('assets/controller.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+h1 {
+  color: #6d38d8;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+p {
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.carousel-slide {
+  display: flex;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.game-card {
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.game-card img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 380px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+
+.game-card h3 {
+  margin: 15px 0 5px 0;
+  color: #ffffff;
+  font-size: 1.4rem;
+}
+
+.game-card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #cccccc;
+}
+
+.nav-btn {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  border: none;
+  font-size: 22px;
+  padding: 12px 16px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+  transition: background-color 0.2s ease;
+}
+
+.prev-btn { left: 12px; }
+.next-btn { right: 12px; }
+
+.nav-btn:hover {
+  background-color: #6d38d8;
+  color: #000000;
+}
+
+.game-card p {
+  text-align: justify;
+  word-break: break-word;
+  white-space: normal;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  color: #ffffff;
+}

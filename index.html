@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to My Favorite Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Tombol navigasi melayang di ujung layar -->
+  <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+  <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+
+  <h1>Welcome to My Favorite Games</h1>
+
+  <div class="carousel-container">
+    <div class="carousel-slide">
+      <!-- Game 1 -->
+      <div class="game-card" data-audio="assets/batman.mp3">
+        <img src="assets/Batman_Arkham_Knight_Cover_Art.jpg" alt="Batman: Arkham Knight">
+        <h3>Batman: Arkham Knight</h3>
+        <p>Mengikuti perjuangan Batman menghadapi persekutuan 
+          Scarecrow dan sosok misterius Arkham Knight yang 
+          mengancam untuk menghancurkan Gotham City secara total.
+        </p>
+      </div>
+
+      <!-- Game 2 -->
+      <div class="game-card" data-audio="assets/rdr2.mp3">
+        <img src="assets/Red_Dead_Redemption_II.jpg" alt="Red Dead Redemption 2">
+        <h3>Red Dead Redemption 2</h3>
+        <p>
+          Menceritakan Arthur Morgan dan kelompok Van der Linde 
+          yang menjadi buronan di era akhir Wild West, 
+          mengeksplorasi konflik antara loyalitas pada kelompok 
+          dan prinsip pribadinya
+        </p>
+      </div>
+
+      <!-- Game 3 -->
+      <div class="game-card" data-audio="assets/sekiro.mp3">
+        <img src="assets/Sekiro_art.jpg" alt="Sekiro: Shadows Die Twice">
+        <h3>Sekiro: Shadows Die Twice</h3>
+        <p>
+         Berpusat pada perjalanan seorang Shinobi bernama Wolf 
+         yang bertarung di era Sengoku Jepang demi menyelamatkan 
+         tuannya dan membalas dendam pada klan Ashina.
+        </p>
+      </div>
+
+      <!-- Game 4 -->
+      <div class="game-card" data-audio="assets/sifu.mp3">
+        <img src="assets/Sifu_cover_art.jpg" alt="Sifu">
+        <h3>Sifu</h3>
+        <p>
+          Kisah pembalasan dendam seorang murid Kung Fu muda 
+          yang mengejar lima pembunuh keluarganya, di mana setiap 
+          kali tewas ia kembali hidup namun usianya bertambah tua.
+        </p>
+      </div>
+
+      <!-- Game 5 -->
+      <div class="game-card" data-audio="assets/splintercell.mp3">
+        <img src="assets/Tom_Clancy's_Splinter_Cell_-_Chaos_Theory_Coverart.png" alt="Splinter Cell Chaos Theory">
+        <h3>Splinter Cell: Chaos Theory</h3>
+        <p>
+          Berfokus pada agen rahasia Sam Fisher dari Third Echelon 
+          yang bertugas mencegah perang informasi global 
+          akibat serangan siber pada infrastruktur penting dunia.
+        </p>
+      </div>
+
+      <!-- Game 6 -->
+      <div class="game-card" data-audio="assets/transformers.mp3">
+        <img src="assets/Transformers,_Fall_of_Cybertron_PC_box_art.jpg" alt="Transformers: Fall of Cybertron">
+        <h3>Transformers: Fall of Cybertron</h3>
+        <p>
+          Mengisahkan pertempuran epik terakhir antara Autobots dan Decepticons 
+          di planet Cybertron sebelum mereka terpaksa melarikan diri menggunakan 
+          kapal Ark.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <audio id="gameSound"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
