@@ -1,8 +1,13 @@
-body {
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body {
   /* Mengambil gambar background dari folder lokal */
   background-image: url('assets/controller.png');
   background-size: cover;
-  background-position: center center;
+  background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
   color: #e0e0e0;
