@@ -18,7 +18,7 @@ h1 {
   color: #6d38d8;
   font-size: 2.2rem;
   margin-bottom: 10px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  text-shadow: 2px 2px 4px rgba(253, 253, 253, 0.8);
 }
 
 p {
@@ -26,6 +26,10 @@ p {
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
+.carousel-container {
+    position: fixed;
+    overflow: hidden; /* Mencegah gambar lain berjejer keluar */
+  }
 
 .carousel-slide {
   display: flex;
@@ -103,8 +107,6 @@ p {
   /* Kunci container agar tombol dan gambar menyatu */
   .carousel-container {
     position: relative;
-    width: 90%;
-    max-width: 360px;
     overflow: hidden; /* Mencegah gambar lain berjejer keluar */
   }
 
@@ -142,6 +144,11 @@ p {
 
   .prev-btn { left: 5px; }
   .next-btn { right: 5px; }
+}
+
+  .nav-btn:hover {
+    background-color: #6d38d8;
+    color: #000000;
 }
 
 /* 1. KHUSUS ANDROID MODE PORTRAIT (TEGAK) */
